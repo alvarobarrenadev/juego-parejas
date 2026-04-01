@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: "juego-parejas",
+  base: "/juego-parejas/",
   build: {
     rollupOptions: {
       input: {
